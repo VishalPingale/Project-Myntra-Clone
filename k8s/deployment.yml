@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: myntra
-        image: vishalsspingale/myntraa:4
+        image: vishalsspingale/myntraa:5
         ports:
         - containerPort: 3000   # Use port 3000
 
